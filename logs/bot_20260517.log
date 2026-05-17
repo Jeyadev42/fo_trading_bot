@@ -1,0 +1,9 @@
+12:22:38 | INFO    | main                 | ============================================================
+12:22:38 | INFO    | main                 | NSE F&O Trading Bot starting — mode=PAPER
+12:22:38 | INFO    | main                 | Strategy: short_straddle
+12:22:38 | INFO    | main                 | Time: 2026-05-17 12:22:38
+12:22:38 | INFO    | main                 | ============================================================
+12:22:38 | INFO    | engine               | Engine started.
+12:22:38 | INFO    | engine               | Market closed. Waiting 1252 min until open…
+12:22:56 | INFO    | main                 | Shutdown signal received — squaring off and exiting…
+12:22:56 | INFO    | engine               | Engine shut down cleanly.
